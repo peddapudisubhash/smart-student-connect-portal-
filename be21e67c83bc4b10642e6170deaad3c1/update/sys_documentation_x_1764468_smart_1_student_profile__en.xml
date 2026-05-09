@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="student profile" language="en" table="x_1764468_smart_1_student_profile">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>student profile</label>
+            <language>en</language>
+            <name>x_1764468_smart_1_student_profile</name>
+            <plural>student profiles</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-09 15:41:00</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>student profile</sys_name>
+            <sys_package display_value="smart student connect portal 11" source="x_1764468_smart_1">be21e67c83bc4b10642e6170deaad3c1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="smart student connect portal 11">be21e67c83bc4b10642e6170deaad3c1</sys_scope>
+            <sys_update_name>sys_documentation_x_1764468_smart_1_student_profile__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-09 15:41:00</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
